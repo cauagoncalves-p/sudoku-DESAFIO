@@ -14,6 +14,9 @@ public class Board {
         this.spaces = spaces;
     }
 
+    public List<List<Space>> getSpaces() {
+        return spaces;
+    }
 
     public GameStatusEnum getStatus() {
         if (spaces.stream().flatMap(Collection::stream).noneMatch(s -> !s.isFixed() && nonNull(s.getActual()))) {
